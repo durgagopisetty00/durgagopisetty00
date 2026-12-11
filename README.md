@@ -1,4 +1,4 @@
-### Hi there 👋
+### Hi, I'm Durga 👋
 
 Embedded software engineer working with STM32 and NXP microcontrollers.
 
